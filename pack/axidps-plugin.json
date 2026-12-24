@@ -1,0 +1,11 @@
+{
+  "id": "iruixos.dark",
+  "name": "iruixos Dark",
+  "version": "1.0.0",
+  "author": "iruixos",
+  "api": 2,
+  "windows": [],
+  "themes": [
+    "themes/iruixos-dark.json"
+  ]
+}
